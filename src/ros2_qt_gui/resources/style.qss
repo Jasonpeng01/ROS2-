@@ -1,0 +1,118 @@
+/* 游戏风格暗色主题 */
+QMainWindow {
+    background: qlineargradient(x1:0, y1:0, x2:0, y2:1,
+        stop:0 #0f0c29, stop:0.5 #302b63, stop:1 #24243e);
+}
+
+QLabel#titleLabel {
+    color: #00d4ff;
+    font-size: 22px;
+    font-weight: bold;
+    padding: 10px;
+    qproperty-alignment: AlignCenter;
+}
+
+QLabel#posLabel, QLabel#speedTitleLabel {
+    color: #aaaacc;
+    font-size: 13px;
+    padding: 2px 8px;
+}
+
+QLCDNumber {
+    background: #0a0a1a;
+    border: 2px solid #00aaff;
+    border-radius: 6px;
+    color: #00ffcc;
+    min-height: 40px;
+}
+
+QPushButton {
+    background: #1a3a6a;
+    color: #ddeeff;
+    border: 2px solid #00aaff;
+    border-radius: 6px;
+    padding: 8px 16px;
+    font-size: 13px;
+    font-weight: bold;
+    min-height: 32px;
+}
+
+QPushButton:hover {
+    background: #2a5a9a;
+    border-color: #00d4ff;
+}
+
+QPushButton:pressed {
+    background: #0a2a4a;
+}
+
+QPushButton#stopButton {
+    background: #8a1a1a;
+    border-color: #ff4444;
+    color: #ffffff;
+}
+
+QPushButton#stopButton:hover {
+    background: #aa2a2a;
+    border-color: #ff6666;
+}
+
+QPushButton#navGoalButton {
+    background: #1a6a3a;
+    border-color: #44ff44;
+}
+
+QPushButton#navGoalButton:checked {
+    background: #2a8a4a;
+    border-color: #66ff66;
+}
+
+QComboBox {
+    background: #1a1a3a;
+    color: #ddeeff;
+    border: 2px solid #00aaff;
+    border-radius: 4px;
+    padding: 4px 8px;
+    font-size: 13px;
+    min-height: 28px;
+}
+
+QComboBox:hover {
+    border-color: #00d4ff;
+}
+
+QComboBox::drop-down {
+    border: none;
+    width: 24px;
+}
+
+QComboBox QAbstractItemView {
+    background: #1a1a3a;
+    color: #ddeeff;
+    selection-background-color: #2a5a9a;
+    border: 1px solid #00aaff;
+}
+
+QGraphicsView {
+    background: #000000;
+    border: 3px solid #00aaff;
+    border-radius: 8px;
+}
+
+QStatusBar {
+    background: #0a0a2a;
+    color: #ffffff;
+    border-top: 2px solid #00aaff;
+    font-size: 12px;
+    padding: 2px;
+}
+
+QStatusBar QLabel {
+    color: #ffffff;
+    font-size: 12px;
+}
+
+QMessageBox {
+    background: #1a1a3a;
+    color: #ddeeff;
+}
